@@ -1,12 +1,5 @@
 {
   "peperaiohardware": [
-    "peperaiohardware/119464",
-    "peperaiohardware/119465",
-    "peperaiohardware/119466",
-    "peperaiohardware/119467",
-    "peperaiohardware/119468",
-    "peperaiohardware/119469",
-    "peperaiohardware/119470",
     "peperaiohardware/119471",
     "peperaiohardware/119472",
     "peperaiohardware/119473",
@@ -1999,7 +1992,14 @@
     "peperaiohardware/127968",
     "peperaiohardware/127969",
     "peperaiohardware/127970",
-    "peperaiohardware/127971"
+    "peperaiohardware/127971",
+    "peperaiohardware/127972",
+    "peperaiohardware/127973",
+    "peperaiohardware/127974",
+    "peperaiohardware/127975",
+    "peperaiohardware/127976",
+    "peperaiohardware/127977",
+    "peperaiohardware/127978"
   ],
   "Promos_tech1": [
     "Promos_tech1/65142",
