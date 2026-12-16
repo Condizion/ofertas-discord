@@ -1,7 +1,5 @@
 {
   "peperaiohardware": [
-    "peperaiohardware/121004",
-    "peperaiohardware/121005",
     "peperaiohardware/121006",
     "peperaiohardware/121007",
     "peperaiohardware/121008",
@@ -1999,7 +1997,9 @@
     "peperaiohardware/129879",
     "peperaiohardware/129880",
     "peperaiohardware/129881",
-    "peperaiohardware/129882"
+    "peperaiohardware/129882",
+    "peperaiohardware/129897",
+    "peperaiohardware/129898"
   ],
   "Promos_tech1": [
     "Promos_tech1/65266",
